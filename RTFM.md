@@ -5,7 +5,10 @@
 - [Преобразование Фурье (w)](https://ru.wikipedia.org/wiki/Преобразование_Фурье)
 - [Суть преобразования Фурье](https://faultan.ru/tag/fourier_transform/)
 - [Метод симметричных составляющих (w)](https://ru.wikipedia.org/wiki/Метод_симметричных_составляющих)
+
+## Tools
 - [Wave.exe](https://dev.ekra.ru/software/package?packageId=2)
+- [KIWI-viewer](http://i-mt.net/support/programs/kiwi-viewer)
 
 ## Comtrade
 
