@@ -1,3 +1,6 @@
 Welcome to the iosc.py wiki!
 
-- [[RTFM]]
+- [[Now]]: Current state
+- [[RTFM]]: usual things
+- [[Backup]]: not usual things
+- [[Resume]]: remember these
