@@ -20,14 +20,14 @@ Some usual things
 
 ### 3.1. Python
 
-- [openComtradeViewer](https://github.com/ldemattos/openComtradeViewer)
+- [~~openComtradeViewer~~](https://github.com/ldemattos/openComtradeViewer) - py2, tk
 - [python-comtrade](https://github.com/dparrini/python-comtrade) - py3 1991..2013 read, no rel, 2018-09-17..2021-10-14  64 commits, wants numpy
 - [~~pycomtrade~~](https://github.com/miguelmoreto/pycomtrade) - py2?, no rel, 2010-03-11..2022-03-04 55 commits, wants numpy/pandas, seems R.I.P.
 
 ### 3.2. C++
 
-- [comtrade-plot](https://github.com/ispirata/comtrade-plot)
-- [~~comtradeBrowser~~](https://github.com/nokk1987/comtradeBrowser)
+- [comtrade-plot](https://github.com/ispirata/comtrade-plot) - 1 commit, QCP
+- [~~comtradeBrowser~~](https://github.com/nokk1987/comtradeBrowser) - 2 commits, QCP
 
 ## Misc
 
