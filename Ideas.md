@@ -1,0 +1,5 @@
+- `comtrade.py` in time
+- ms &rArr; &mu;s
+- Plaintext comtrade specification
+- Try Qwt
+- QTableWidget &rArr; QGridLayout
