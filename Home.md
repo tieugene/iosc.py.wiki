@@ -4,3 +4,4 @@ Welcome to the iosc.py wiki!
 - [[RTFM]]: usual things
 - [[Backup]]: not usual things
 - [[Resume]]: remember these
+- [[Ideas]]
