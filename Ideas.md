@@ -1,5 +1,6 @@
-- `comtrade.py` in time
-- ms &rArr; &mu;s
+- `comtrade.py` in time (?)
+- ms:float &rArr; &mu;s:int
+- &rdsh; QCustomPlot &rArr; QGraphicsScene
+- QTableWidget &rArr; QGridLayout
 - Plaintext comtrade specification
 - Try Qwt
-- QTableWidget &rArr; QGridLayout
