@@ -5,4 +5,4 @@
 - Plaintext comtrade specification
 - Try:
   + [Qwt](https://qwt.sourceforge.io/)
-  + [JKQTPlotter](https://jkriege2.github.io/JKQtPlotter/index.html)
+  + [JKQTPlotter](https://github.com/jkriege2/JKQtPlotter)
