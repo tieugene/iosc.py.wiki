@@ -1,7 +1,8 @@
 - `comtrade.py` in time (?)
 - ms:float &rArr; &mu;s:int
 - &rdsh; QCustomPlot &rArr; QGraphicsScene
-- QTableWidget &rArr; QGridLayout
+- SignalBarTable(QTableWidget) &rArr; QGridLayout
+- SignalBarTable(QTableWidget &rArr; QTableView)
 - Plaintext comtrade specification
 - Try:
   + [Qwt](https://qwt.sourceforge.io/)
