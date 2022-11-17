@@ -1,6 +1,7 @@
 - `comtrade.py` in time (?)
 - ms:float &rArr; &mu;s:int
 - &rdsh; QCustomPlot &rArr; QGraphicsScene (pure Qt)
+- &rdsh; `QGraphicsItem::ItemIgnoresTransformations`
 - SignalBarTable(QTableWidget) &rArr; QGridLayout
 - SignalBarTable(QTableWidget &rArr; QTableView)
 - Plaintext comtrade specification
