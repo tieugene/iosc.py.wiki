@@ -1,0 +1,97 @@
+@startuml
+'https://plantuml.com/class-diagram
+left to right direction
+
+package section {
+    class OneRowTable
+    class TimeAxisTable
+    class StatusBarTable
+    class SignalListTable
+    class _SignalListTableA
+    class _SignalListTableS
+    class HScroller
+}
+
+package widget {
+    package common {
+        class CleanScrollArea
+    }
+    package top {
+        class _CleanScrollAreaT
+        class TimeAxisWidget
+    }
+    package bottom {
+        class _CleanScrollAreaS
+        class StatusBarWidget
+    }
+    package ctrl {
+        class ZoomButton
+        class SignalCtrlWidget
+        class StatusSignalCtrlWidget
+        class AnalogSignalCtrlWidget
+    }
+    package chart {
+        class SignalScrollArea
+        class _SignalScrollAreaA
+        class _SignalScrollAreaS
+        class SignalChartWidget
+        class StatusSignalChartWidget
+        class NumScatterStyle
+        class ScatterLabel
+        class AnalogSignalChartWidget
+    }
+    package ptr {
+        class MainPtr
+        class OldPtr
+        class MainPtrTip
+        class MainPtrRect
+    }
+}
+
+' inheritance
+TimeAxisTable <|-- OneRowTable
+StatusBarTable <|-- OneRowTable
+
+_SignalListTableA <|-- SignalListTable
+_SignalListTableS <|-- SignalListTable
+
+StatusSignalCtrlWidget <|-- SignalCtrlWidget
+AnalogSignalCtrlWidget <|-- SignalCtrlWidget
+
+StatusSignalChartWidget <|-- SignalChartWidget
+AnalogSignalChartWidget <|-- SignalChartWidget
+' fake
+_CleanScrollAreaT <|-- CleanScrollArea
+_CleanScrollAreaS <|-- CleanScrollArea
+_SignalScrollAreaA <|-- SignalScrollArea
+_SignalScrollAreaS <|-- SignalScrollArea
+
+' aggregation
+class ComtradeWidget
+ComtradeWidget o-- TimeAxisTable
+ComtradeWidget o-- _SignalListTableA
+ComtradeWidget o-- _SignalListTableS
+ComtradeWidget o-- StatusBarTable
+ComtradeWidget o-- HScroller
+
+TimeAxisTable o-- _CleanScrollAreaT
+_CleanScrollAreaT o-- TimeAxisWidget
+
+StatusBarTable o-- _CleanScrollAreaS
+_CleanScrollAreaS o-- StatusBarWidget
+
+SignalCtrlWidget *-- ZoomButton
+_SignalListTableA *-- AnalogSignalCtrlWidget
+_SignalListTableA *-- _SignalScrollAreaA
+_SignalScrollAreaA *-- AnalogSignalChartWidget
+
+_SignalListTableS *-- StatusSignalCtrlWidget
+_SignalListTableS *-- _SignalScrollAreaS
+_SignalScrollAreaS *-- StatusSignalChartWidget
+
+SignalChartWidget o-- MainPtr
+SignalChartWidget o-- OldPtr
+SignalChartWidget o-- MainPtrTip
+SignalChartWidget o-- MainPtrRect
+
+@enduml
