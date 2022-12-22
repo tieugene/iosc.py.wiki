@@ -35,3 +35,4 @@ Some usual things
 - [QCP perfomance](https://www.qcustomplot.com/documentation/performanceimprovement.html)
 - [Sync scrolling of 2 tables](https://www.riverbankcomputing.com/pipermail/pyqt/2011-November/030646.html)
 - k/v by i: `lastKey = (ui->customPlot_1->graph(0)->data()->at(i)->key)`
+- [Class diagram](cd.plantuml)
