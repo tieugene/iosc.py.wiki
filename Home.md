@@ -7,3 +7,4 @@ Welcome to the iosc.py wiki!
 - [[Ideas]]
 - [[Refs]]
 - [[OFG]]
+- [[Bugs]]
