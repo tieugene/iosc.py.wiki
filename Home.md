@@ -8,3 +8,4 @@ Welcome to the iosc.py wiki!
 - [[Refs]]
 - [[OFG]]
 - [[Bugs]]
+- [[Alternates]]
