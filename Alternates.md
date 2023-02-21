@@ -11,7 +11,7 @@
 - [LabVIEW Electrical Power Toolkit](https://www.ni.com/ru-ru/support/downloads/software-products/download.labview-electrical-power-toolkit.html#442601)
 - [SIGRA](https://www.siemens.com/global/en/products/energy/energy-automation-and-smart-grid/protection-relays-and-control/engineering-tools-for-protection/fault-record-evaluation-sigra.html) &copy; Siemens
 - EnerVista UR SETUP &copy; GE
-- ~~SignW~~ &copy; Прософт-Системы
 - _RecView_ &copy; Экра
 - _WNDR32_ &copy; Экра
+- ~~SignW &copy; Прософт-Системы~~
 - [altogether](http://dororz.ru/pt2_16_2.htm)
