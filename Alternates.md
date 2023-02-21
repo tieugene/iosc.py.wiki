@@ -1,6 +1,6 @@
 # Alternates
 
-- [Wave.exe](https://dev.ekra.ru/software/package?packageId=2) &copy; Экра
+- [Wave](https://dev.ekra.ru/software/package?packageId=2) &copy; Экра
 - [KIWI-viewer](http://i-mt.net/support/programs/kiwi-viewer) &copy; Микропроцессорные технологии
 - [BSope](https://relematika.ru/products/servisnoe-po/bscope-prosmotr-i-analiz-ostsillogramm/) &copy; Релематика
 - [FastView](https://www.mtrele.ru/texnicheskaya-podderzhka/programmnoe-obespechenie/fastview.html) &copy; Механотроника
